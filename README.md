@@ -11,12 +11,6 @@
 
 ---
 
-## 🙋 About Me
-- 기계과 공고 → 게임학과 → 스마트팩토리 교육(데이터분석 K-뉴딜 아카데미 수료) 순으로 공부했습니다.
-- 현장(기계)과 소프트웨어(게임·Unity), 데이터 분석을 모두 경험했습니다.
-- 제조 데이터를 분석해 설비 이상을 미리 찾는 일에 관심이 많습니다.
-- 장기적으로는 석·박사 과정까지 공부해 깊이 있는 전문가가 되는 것이 목표입니다.
-
 ## 🛠 Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
@@ -33,11 +27,6 @@
 - RED/YELLOW/GREEN 3단계 경보 체계로 점검 우선순위 제안
 - 👉 [프로젝트 저장소 바로가기](저장소 링크)
 
-## 🎬 YouTube
-[채널 소개 한 줄]
-- [영상 제목 1](링크)
-- [영상 제목 2](링크)
 
 ## 📫 Contact
-- Email: [이메일]
-- Blog/Notion: [링크]
+- Email: dmsalstjdals@naver.com
