@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="www.youtube.com/@Choi_Doon"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://www.youtube.com/@Choi_Doon"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
   <a href="https://app.notion.com/p/4285a20b21ba8178828bdec9612ef380?source=copy_link"><img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"></a>
 </p>
 
