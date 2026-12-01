@@ -1,13 +1,12 @@
-<h1 align="center">안녕하세요, [이름]입니다 👋</h1>
+<h1 align="center">안녕하세요, 최성민 입니다. 👋</h1>
 
 <p align="center">
   제조 현장의 데이터를 읽고, 멈추지 않는 공장을 만드는 데이터 분석가를 꿈꿉니다.
 </p>
 
 <p align="center">
-  <a href="[유튜브 채널 링크]"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="[블로그/노션 링크]"><img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"></a>
-  <a href="mailto:[이메일]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="www.youtube.com/@Choi_Doon"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://app.notion.com/p/4285a20b21ba8178828bdec9612ef380?source=copy_link"><img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"></a>
 </p>
 
 ---
